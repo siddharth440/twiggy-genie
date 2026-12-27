@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "twiggy-genie": {
+      "command": "C:/Users/siddh/.gemini/antigravity/scratch/twiggy-genie/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/siddh/.gemini/antigravity/scratch/twiggy-genie/mcp_server/server.py"
+      ],
+      "env": {
+        "TWIGGY_DB_PATH": "C:/Users/siddh/.gemini/antigravity/scratch/twiggy-genie/data/twiggy_genie.db"
+      }
+    }
+  }
+}
